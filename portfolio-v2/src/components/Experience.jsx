@@ -28,7 +28,7 @@ const Experience = () => {
                 >
                     <h3 className="text-sm uppercase tracking-widest text-white/40 font-semibold mb-12">Experience</h3>
 
-                    <div className="space-y-12 border-l-2 border-white/[0.08] ml-3 md:ml-6 pl-8 relative">
+                    <div className="space-y-12 border-l-2 border-white/[0.08] ml-2 md:ml-6 pl-6 md:pl-8 relative">
                         {experiences.map((exp, idx) => (
                             <motion.div
                                 key={idx}
@@ -38,7 +38,7 @@ const Experience = () => {
                                 transition={{ delay: idx * 0.2 }}
                                 className="relative"
                             >
-                                <span className="absolute -left-[41px] top-1 w-5 h-5 rounded-full bg-black border-4 border-indigo-500/50"></span>
+                                <span className="absolute -left-[33px] md:-left-[41px] top-1 w-4 h-4 md:w-5 md:h-5 rounded-full bg-black border-[3px] md:border-4 border-indigo-500/50"></span>
                                 <div className="mb-2">
                                     <h4 className="text-xl font-bold text-white">{exp.role}</h4>
                                     <span className="text-indigo-400 font-medium">{exp.company}</span>

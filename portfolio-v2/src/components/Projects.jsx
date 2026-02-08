@@ -35,14 +35,14 @@ const Projects = () => {
                 >
                     <h3 className="text-sm uppercase tracking-widest text-white/40 font-semibold mb-12">Selected Projects</h3>
 
-                    <div className="grid grid-cols-1 gap-8">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                         {projects.map((project, idx) => (
                             <a
                                 key={idx}
                                 href={project.link}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="group block bg-white/[0.03] border border-white/[0.08] rounded-2xl p-8 hover:bg-white/[0.05] hover:border-white/[0.15] transition-all duration-300 hover:shadow-lg hover:shadow-indigo-500/10"
+                                className="group block bg-white/[0.03] border border-white/[0.08] rounded-2xl p-6 md:p-8 hover:bg-white/[0.05] hover:border-white/[0.15] transition-all duration-300 hover:shadow-lg hover:shadow-indigo-500/10"
                             >
                                 <div className="flex justify-between items-start mb-4">
                                     <h4 className="text-xl font-bold text-white group-hover:text-indigo-400 transition-colors">

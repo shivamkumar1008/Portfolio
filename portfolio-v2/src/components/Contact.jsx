@@ -3,18 +3,18 @@ import { motion } from 'framer-motion';
 
 const Contact = () => {
     return (
-        <section id="contact" className="py-20 lg:py-32 flex flex-col items-center justify-center min-h-screen relative overflow-hidden">
+        <section id="contact" className="py-12 lg:py-32 flex flex-col items-center justify-center min-h-screen relative overflow-hidden">
             {/* Background Gradients */}
 
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-indigo-500/10 blur-[120px] rounded-full -z-10" />
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] md:w-[500px] h-[300px] md:h-[500px] bg-indigo-500/10 blur-[80px] md:blur-[120px] rounded-full -z-10" />
 
-            <div className="container mx-auto px-6 relative z-10">
+            <div className="container mx-auto px-4 md:px-6 relative z-10">
                 <motion.div
                     initial={{ opacity: 0, y: 40 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.8, ease: "easeOut" }}
-                    className="max-w-4xl mx-auto bg-white/[0.02] backdrop-blur-xl border border-white/[0.08] rounded-3xl p-10 md:p-16 text-center shadow-2xl shadow-indigo-500/10 relative group"
+                    className="max-w-4xl mx-auto bg-white/[0.02] backdrop-blur-xl border border-white/[0.08] rounded-3xl p-8 md:p-16 text-center shadow-2xl shadow-indigo-500/10 relative group"
                 >
                     {/* Subtle glow on hover */}
                     <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-indigo-500/5 via-transparent to-rose-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none" />
